@@ -53,8 +53,15 @@ jobs:
         with:
           name: test-reports
           path: |
-            **/build/reports/
-            **/build/test-results/
+            build/reports/
+            domain/build/reports/
+            domain/build/test-results/
+            data/build/reports/
+            data/build/test-results/
+            playback/build/reports/
+            playback/build/test-results/
+            app/build/reports/
+            app/build/test-results/
           if-no-files-found: warn
 
   devices:
