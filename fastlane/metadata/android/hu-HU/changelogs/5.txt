@@ -1,0 +1,3 @@
+Újdonságok a 0.1.4-es verzióban:
+• Több nyelven is kijavítottuk az alkalmazások leírásait
+• A 0.1.3-as verziótól kezdve az alkalmazásnak új alkalmazás-azonosítója van: ha korábbi verziót telepítettél, ez a verzió külön alkalmazásként fog települni. Add hozzá újra a mappáidat, majd távolítsd el a régi verziót!

@@ -1,0 +1,3 @@
+Ọhụrụ na 0.1.4:
+• Nkọwa ngwa emezigharịrị n'ọtụtụ asụsụ
+• Kemgbe 0.1.3, ngwa ahụ nwere ID ngwa ọhụrụ: ọ bụrụ na ị wụnyela ụdị mbụ, nke a na-etinye dị ka ngwa dị iche. Tinye folda gị ọzọ, wee wepụ ụdị ochie ahụ.

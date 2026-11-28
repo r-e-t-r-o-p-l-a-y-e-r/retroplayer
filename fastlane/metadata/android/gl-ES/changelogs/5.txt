@@ -1,0 +1,3 @@
+Novidades na versión 0.1.4:
+• Descricións da aplicación corrixidas en varios idiomas
+• Desde a versión 0.1.3, a aplicación ten un novo ID de aplicación: se instalaches unha versión anterior, esta instálase como unha aplicación independente. Engade de novo os teus cartafoles e desinstala a versión antiga.

@@ -1,0 +1,3 @@
+Yang baru di versi 0.1.4:
+• Deskripsi aplikasi telah diperbaiki dalam beberapa bahasa
+• Sejak versi 0.1.3, aplikasi ini memiliki ID aplikasi baru: jika Anda telah menginstal versi sebelumnya, versi ini akan terpasang sebagai aplikasi terpisah. Tambahkan kembali folder-folder Anda, lalu hapus instalasi versi lama

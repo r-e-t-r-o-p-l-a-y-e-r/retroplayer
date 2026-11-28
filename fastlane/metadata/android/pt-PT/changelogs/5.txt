@@ -1,0 +1,3 @@
+Novidades na versão 0.1.4:
+• Corrigimos as descrições das aplicações em várias línguas
+• A partir da versão 0.1.3, a aplicação tem um novo ID de aplicação: se tiver instalado uma versão anterior, esta será instalada como uma aplicação separada. Adicione novamente as suas pastas e, em seguida, desinstale a versão antiga

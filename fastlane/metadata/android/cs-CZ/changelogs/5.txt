@@ -1,0 +1,3 @@
+Novinky ve verzi 0.1.4:
+• Opraveny popisy aplikací v několika jazycích
+• Od verze 0.1.3 má aplikace nové ID: pokud jste měli nainstalovanou starší verzi, tato se nainstaluje jako samostatná aplikace. Znovu přidejte své složky a poté odinstalujte starou verzi.

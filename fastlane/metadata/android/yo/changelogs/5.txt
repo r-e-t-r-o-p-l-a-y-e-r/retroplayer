@@ -1,0 +1,3 @@
+Tuntun ninu 0.1.4:
+• Àtúnṣe àwọn àpèjúwe àpù ní ọ̀pọ̀lọpọ̀ èdè
+• Láti 0.1.3, àpù náà ní ID àpù tuntun kan: tí o bá fi ẹ̀yà ìṣáájú kan sori ẹ̀rọ, èyí náà ń fi sori ẹ̀rọ gẹ́gẹ́ bí àpù mìíràn. Fi àwọn fódà rẹ kún un lẹ́ẹ̀kan sí i, lẹ́yìn náà yọ ẹ̀yà àtijọ́ kúrò.

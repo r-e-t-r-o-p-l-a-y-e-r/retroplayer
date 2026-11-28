@@ -1,0 +1,3 @@
+Nytt i versjon 0.1.4:
+• Rettede appbeskrivelser på flere språk
+• Fra og med versjon 0.1.3 har appen fått en ny app-ID: hvis du har installert en tidligere versjon, vil denne installeres som en egen app. Legg til mappene dine på nytt, og avinstaller deretter den gamle versjonen

@@ -1,0 +1,3 @@
+Novum in versione 0.1.4:
+• Descriptiones applicationum correctae in pluribus linguis.
+• Ab versione 0.1.3, applicatio novum identificatorium applicationis habet: si versionem priorem instituisti, haec ut applicatio separata instituitur. Iterum fasciculos tuos adde, deinde versionem veterem deinstalla.

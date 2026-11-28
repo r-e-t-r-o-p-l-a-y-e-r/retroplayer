@@ -1,0 +1,3 @@
+Nuevo en 0.1.4:
+• S'han correchito as descripcions de l'aplicación en cuantas luengas.
+• Dende a versión 0.1.3 l'aplicación tiene un nuevo ID: si tenebas instalada una versión anterior, ista s'instala como una aplicación separada. Adhibe as tuyas carpetas unatra vegada, y dimpués desinstala a versión viella.

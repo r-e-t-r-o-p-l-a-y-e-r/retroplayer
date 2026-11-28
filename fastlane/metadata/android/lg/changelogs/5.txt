@@ -1,0 +1,3 @@
+Ekipya mu 0.1.4:
+• Ennyonyola za app ezitereezeddwa mu nnimi eziwerako
+• Okuva 0.1.3 app erina app ID empya: bw’oba ossaako enkyusa eyasooka, eno eteeka nga app ey’enjawulo. Ddamu yongera ku folda zo, olwo oggyewo enkyusa enkadde

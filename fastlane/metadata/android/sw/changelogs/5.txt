@@ -1,0 +1,3 @@
+Mpya katika 0.1.4:
+• Maelezo ya programu yaliyosahihishwa katika lugha kadhaa
+• Tangu 0.1.3 programu ina kitambulisho kipya cha programu: ikiwa umesakinisha toleo la awali, hili husakinishwa kama programu tofauti. Ongeza folda zako tena, kisha ondoa toleo la zamani

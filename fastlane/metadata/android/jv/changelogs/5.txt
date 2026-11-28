@@ -1,0 +1,3 @@
+Anyar ing 0.1.4:
+• Katrangan aplikasi sing wis dibenerake ing pirang-pirang basa
+• Wiwit 0.1.3, aplikasi iki nduweni ID aplikasi anyar: yen sampeyan nginstal versi sadurunge, sing iki bakal diinstal minangka aplikasi sing kapisah. Tambah folder sampeyan maneh, banjur copot versi lawas.

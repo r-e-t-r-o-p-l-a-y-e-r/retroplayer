@@ -1,0 +1,3 @@
+Kura min bɛ 0.1.4 kɔnɔ:
+• Application ɲɛfɔliw latilenna kan damadɔw la
+• Komin 0.1.3 app in bɛ ni appli ID kura ye: n’i ye version kɔrɔ dɔ sigi sen kan, nin bɛ installer i n’a fɔ app danfaralen. Aw ye aw ka foli fara a kan tuguni, o kɔ, a kɔrɔlen bɔ a kɔnɔ

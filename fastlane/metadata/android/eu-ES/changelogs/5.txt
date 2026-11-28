@@ -1,0 +1,3 @@
+0.1.4 bertsioan berria:
+• Aplikazioen deskribapenak zuzendu dira hainbat hizkuntzatan
+• 0.1.3 bertsiotik aurrera, aplikazioak aplikazio ID berria du: aurreko bertsio bat instalatu baduzu, hau aplikazio bereizi gisa instalatzen da. Gehitu zure karpetak berriro, eta desinstalatu bertsio zaharra.

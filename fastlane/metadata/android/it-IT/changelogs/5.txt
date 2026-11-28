@@ -1,0 +1,3 @@
+Novità nella versione 0.1.4:
+• Sono state corrette le descrizioni delle app in diverse lingue
+• A partire dalla versione 0.1.3 l'app ha un nuovo ID: se hai installato una versione precedente, questa verrà installata come app separata. Aggiungi nuovamente le tue cartelle, quindi disinstalla la versione precedente

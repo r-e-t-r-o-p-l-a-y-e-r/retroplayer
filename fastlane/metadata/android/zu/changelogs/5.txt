@@ -1,0 +1,3 @@
+Okusha ku-0.1.4:
+• Izincazelo zohlelo lokusebenza ezilungisiwe ngezilimi eziningana
+• Kusukela ngo-0.1.3 uhlelo lokusebenza lune-app ID entsha: uma ufake inguqulo yangaphambilini, lena ifakwa njengohlelo lokusebenza oluhlukile. Engeza amafolda akho futhi, bese ukhipha inguqulo endala

@@ -1,0 +1,3 @@
+Nýtt í 0.1.4:
+• Leiðréttir forritalýsingar á nokkrum tungumálum
+• Frá útgáfu 0.1.3 hefur forritið nýtt app-auðkenni: ef þú hafðir sett upp eldri útgáfu, mun þessi setjast upp sem sérstakt forrit. Bættu möppunum þínum aftur við og afsettu síðan gamla útgáfuna.

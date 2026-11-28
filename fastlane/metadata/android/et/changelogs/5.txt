@@ -1,0 +1,3 @@
+Uued funktsioonid versioonis 0.1.4:
+• Parandati rakenduste kirjeldusi mitmes keeles
+• Alates versioonist 0.1.3 on rakendusel uus rakenduse ID: kui oled paigaldanud varasema versiooni, paigaldub see uus versioon eraldi rakendusena. Lisa oma kaustad uuesti ja eemalda seejärel vana versioon

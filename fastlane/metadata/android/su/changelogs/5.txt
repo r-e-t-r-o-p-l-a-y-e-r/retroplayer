@@ -1,0 +1,3 @@
+Anyar dina 0.1.4:
+• Pedaran aplikasi anu dikoréksi dina sababaraha basa
+• Ti saprak 0.1.3 aplikasi ieu gaduh ID aplikasi anyar: upami anjeun masang vérsi anu langkung lami, anu ieu bakal dipasang salaku aplikasi anu misah. Tambahkeun deui polder anjeun, teras uninstall vérsi anu lami.

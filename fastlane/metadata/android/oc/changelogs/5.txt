@@ -1,0 +1,3 @@
+Novèl dins 0.1.4:
+• Las descripcions d'aplicacions corregidas dins divèrsas lengas
+• Dempuèi 0.1.3 l'aplicacion a un novèl ID d'aplicacion : s'avètz installat una version anteriora, aquesta s'installa coma una aplicacion separada. Tornatz apondètz vòstres dorsièrs, puèi desinstallatz l'anciana version

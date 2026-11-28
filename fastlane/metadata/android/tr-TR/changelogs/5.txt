@@ -1,0 +1,3 @@
+0.1.4 sürümündeki yenilikler:
+• Çeşitli dillerde uygulama açıklamaları düzeltildi
+• 0.1.3 sürümünden itibaren uygulamanın yeni bir uygulama kimliği vardır: Daha eski bir sürümü yüklediyseniz, bu sürüm ayrı bir uygulama olarak yüklenir. Klasörlerinizi yeniden ekleyin, ardından eski sürümü kaldırın
