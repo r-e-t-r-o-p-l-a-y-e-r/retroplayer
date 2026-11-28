@@ -1,0 +1,3 @@
+Të reja në 0.1.4:
+• Korrigjuar përshkrimet e aplikacioneve në disa gjuhë
+• Që nga versioni 0.1.3, aplikacioni ka një ID të re: nëse keni instaluar një version më të hershëm, ky instalohet si një aplikacion i veçantë. Shtoni përsëri dosjet tuaja, pastaj çinstaloni versionin e vjetër.

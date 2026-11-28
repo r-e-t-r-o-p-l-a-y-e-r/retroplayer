@@ -1,0 +1,3 @@
+Newydd yn 0.1.4:
+• Disgrifiadau ap wedi'u cywiro mewn sawl iaith
+• Ers 0.1.3 mae gan yr ap ID ap newydd: os gwnaethoch chi osod fersiwn gynharach, mae'r un hon yn cael ei gosod fel ap ar wahân. Ychwanegwch eich ffolderi eto, yna dadosodwch yr hen fersiwn.

@@ -1,0 +1,3 @@
+0.1.4-de täze:
+• Birnäçe dilde düzedilen programma düşündirişleri
+• 0.1.3 wersiýasyndan bäri programmanyň täze programma ID-si bar: eger siz öňki wersiýasyny gurnan bolsaňyz, bu aýratyn programma hökmünde gurnalýar. Papkalaryňyzy gaýtadan goşuň, soňra köne wersiýasyny pozuň.

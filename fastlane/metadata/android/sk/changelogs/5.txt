@@ -1,0 +1,3 @@
+Novinky vo verzii 0.1.4:
+• Opravili sme popisy aplikácií v niekoľkých jazykoch
+• Od verzie 0.1.3 má aplikácia nové ID: ak ste mali nainštalovanú staršiu verziu, táto sa nainštaluje ako samostatná aplikácia. Znovu pridajte svoje priečinky a potom odinštalujte starú verziu.

@@ -1,0 +1,3 @@
+Hou i te 0.1.4:
+• Kua whakatikahia ngā whakaahuatanga taupānga i roto i ētahi reo
+• Mai i te 0.1.3, he ID taupānga hou tō te taupānga: mēnā i tāutahia e koe tētahi putanga o mua, ka tāutahia tēnei hei taupānga motuhake. Tāpirihia anō ō kōpaki, kātahi ka tangohia te putanga tawhito.

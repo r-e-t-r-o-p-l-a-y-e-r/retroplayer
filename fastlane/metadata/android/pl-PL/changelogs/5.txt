@@ -1,0 +1,3 @@
+Nowości w wersji 0.1.4:
+• Poprawiono opisy aplikacji w kilku językach
+• Od wersji 0.1.3 aplikacja ma nowy identyfikator: jeśli masz zainstalowaną starszą wersję, ta zostanie zainstalowana jako osobna aplikacja. Dodaj ponownie swoje foldery, a następnie odinstaluj starą wersję

@@ -1,0 +1,3 @@
+Intsha kwi-0.1.4:
+• Iinkcazo ze-app ezilungisiweyo kwiilwimi ezininzi
+• Ukususela ngo-0.1.3, i-app ine-app ID entsha: ukuba ufake inguqulelo yangaphambili, le ifakelwa njenge-app eyahlukileyo. Yongeza iifolda zakho kwakhona, uze ukhuphe inguqulelo endala

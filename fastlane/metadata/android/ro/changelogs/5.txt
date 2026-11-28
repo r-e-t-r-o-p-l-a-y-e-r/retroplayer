@@ -1,0 +1,3 @@
+Noutăți în versiunea 0.1.4:
+• S-au corectat descrierile aplicațiilor în mai multe limbi
+• Începând cu versiunea 0.1.3, aplicația are un nou ID: dacă ai instalat o versiune anterioară, aceasta se va instala ca o aplicație separată. Adaugă din nou folderele, apoi dezinstalează versiunea veche

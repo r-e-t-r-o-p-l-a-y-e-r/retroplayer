@@ -1,0 +1,3 @@
+Nuut in 0.1.4:
+• Gekorrigeerde programbeskrywings in verskeie tale
+• Sedert 0.1.3 het die toepassing 'n nuwe toepassing-ID: as jy 'n vorige weergawe geïnstalleer het, word hierdie een as 'n aparte toepassing geïnstalleer. Voeg jou gidse weer by en deïnstalleer dan die ou weergawe.

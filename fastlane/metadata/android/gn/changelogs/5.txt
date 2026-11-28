@@ -1,0 +1,3 @@
+Ipyahúva 0.1.4-pe:
+• Oñemohenda umi app ñemombe’u heta ñe’ẽme
+• 0.1.3 guive pe app oguereko peteĩ ID app pyahu: remoĩramo peteĩ versión tenondevegua, kóva oñemboguapy peteĩ app añónte ramo. Emoĩ jey ne kundaha, upéi embogue pe versión tuja

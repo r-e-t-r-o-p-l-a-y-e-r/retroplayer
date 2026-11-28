@@ -1,0 +1,3 @@
+Jaunumi versijā 0.1.4:
+• Laboti lietotņu apraksti vairākās valodās
+• Sākot ar versiju 0.1.3, lietotnei ir jauns lietotnes ID: ja esat instalējis agrāku versiju, šī versija tiks instalēta kā atsevišķa lietotne. Atkārtoti pievienojiet savas mapes, pēc tam atinstalējiet veco versiju

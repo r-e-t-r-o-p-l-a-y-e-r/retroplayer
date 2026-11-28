@@ -1,0 +1,3 @@
+Musuq 0.1.4 nisqapi:
+• Achka simikunapi app willakuykunata allichasqa
+• 0.1.3 kaqmanta ruwana huk musuq ruwana ID kaqwan kachkan: sichus huk ñawpaq laya churarqanki, kay huk sapaq ruwana hina churan. Hukmanta qillqana mayt'uykikunata yapay, chaymanta ñawpaq kaqninta hurquy

@@ -1,0 +1,3 @@
+Novaĵo en 0.1.4:
+• Korektitaj aplikaĵaj priskriboj en pluraj lingvoj
+• Ekde versio 0.1.3 la aplikaĵo havas novan aplikaĵan ID-on: se vi instalis pli fruan version, ĉi tiu instaliĝas kiel aparta aplikaĵo. Aldonu viajn dosierujojn denove, poste malinstalu la malnovan version.

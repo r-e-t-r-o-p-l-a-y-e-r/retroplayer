@@ -1,0 +1,3 @@
+Lexintshwa eka 0.1.4:
+• Tinhlamuselo ta ti-app leti lulamisiweke hi tindzimi to hlayanyana
+• Ku sukela eka 0.1.3 app yi na ID leyintshwa ya app: loko u nghenise version ya khale, leyi yi nghenisa tanihi app leyi hambaneke. Engetela tifolda ta wena nakambe, kutani u susa vuhundzuluxeri bya khale

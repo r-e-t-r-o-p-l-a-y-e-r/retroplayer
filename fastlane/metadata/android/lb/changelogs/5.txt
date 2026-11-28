@@ -1,0 +1,3 @@
+Nei an der Versioun 0.1.4:
+• App-Beschreiwunge a verschiddene Sprooche korrigéiert
+• Zënter Versioun 0.1.3 huet d'App eng nei App-ID: wann Dir eng fréier Versioun installéiert hutt, gëtt dës als separat App installéiert. Füügt Är Ordner nach eng Kéier derbäi, an deinstalléiert dann déi al Versioun.

@@ -1,0 +1,3 @@
+Sabo a cikin 0.1.4:
+• An gyara bayanin manhaja a cikin harsuna da dama
+• Tun daga 0.1.3, manhajar tana da sabon ID na manhaja: idan ka shigar da sigar da ta gabata, wannan yana shigarwa azaman wani app daban. Ƙara fayilolinka kuma, sannan cire tsohon sigar.

@@ -1,0 +1,3 @@
+Ùr ann an 0.1.4:
+• Tuairisgeulan aplacaidean air an ceartachadh ann an grunn chànanan
+• Bho 0.1.3 tha ID aplacaid ùr aig an aplacaid: ma stàlaich thu dreach nas tràithe, thèid an tè seo a stàladh mar aplacaid air leth. Cuir na pasganan agad ris a-rithist, agus an uairsin dì-stàlaich an seann dreach.

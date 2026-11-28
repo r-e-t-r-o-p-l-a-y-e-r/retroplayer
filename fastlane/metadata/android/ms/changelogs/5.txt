@@ -1,0 +1,3 @@
+Baharu dalam 0.1.4:
+• Huraian aplikasi yang diperbetulkan dalam beberapa bahasa
+• Sejak 0.1.3, aplikasi ini mempunyai ID aplikasi baharu: jika anda memasang versi terdahulu, yang ini akan dipasang sebagai aplikasi berasingan. Tambahkan folder anda sekali lagi, kemudian nyahpasang versi lama

@@ -1,0 +1,3 @@
+Naujos funkcijos versijoje 0.1.4:
+• Ištaisyti programėlių aprašymai keliomis kalbomis
+• Nuo 0.1.3 versijos programa turi naują programos ID: jei įdiegėte ankstesnę versiją, ši versija bus įdiegta kaip atskira programa. Vėl pridėkite savo aplankus, tada pašalinkite senąją versiją

@@ -1,0 +1,3 @@
+Nua in 0.1.4:
+• Ceartaíodh cur síos ar aipeanna i roinnt teangacha.
+• Ó leagan 0.1.3, tá aitheantas feidhmchláir nua ag an aip: má shuiteáil tú leagan níos luaithe, suiteálfar an ceann seo mar aip ar leith. Cuir do fillteáin isteach arís, ansin dí-shuiteáil an tseanleagan.

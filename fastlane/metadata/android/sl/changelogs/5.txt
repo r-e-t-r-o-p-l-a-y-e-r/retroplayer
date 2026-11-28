@@ -1,0 +1,3 @@
+Novosti v različici 0.1.4:
+• Popravili smo opise aplikacij v več jezikih
+• Od različice 0.1.3 ima aplikacija novo identifikacijsko številko: če ste namestili starejšo različico, se ta namesti kot ločena aplikacija. Ponovno dodajte svoje mape, nato pa odstranite staro različico.

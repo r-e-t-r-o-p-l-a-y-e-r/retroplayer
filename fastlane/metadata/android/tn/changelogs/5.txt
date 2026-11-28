@@ -1,0 +1,3 @@
+E ntšhwa mo go 0.1.4:
+• Ditlhaloso tsa tiriswa tse di baakantsweng ka dipuo di le mmalwa
+• Ka 0.1.3 tiriswa e na le ID e ntšhwa ya tiriswa: fa e le gore o tsentse mofuta wa pelenyana, eno e tsenya jaaka tiriswa e e farologaneng. Tsenya ditsholadifaele tsa gago gape, o bo o ntsha mofuta wa bogologolo

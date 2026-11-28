@@ -1,0 +1,3 @@
+Ġdid fil-0.1.4:
+• Korreġew id-deskrizzjonijiet tal-app f'diversi lingwi
+• Mill-verżjoni 0.1.3 l-app għandha ID ġdid: jekk installajt verżjoni qabel, din tinstallah bħala app separata. Żid il-folderi tiegħek mill-ġdid, imbagħad neħħi l-verżjoni l-qadima.
